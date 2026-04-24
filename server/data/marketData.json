@@ -1,0 +1,80 @@
+[
+  {
+    "city": "Austin",
+    "area": "Downtown",
+    "propertyType": "Condo",
+    "avgPricePerSqft": 540,
+    "avgRent": 2950,
+    "growthOutlook": 8.4,
+    "vacancyRisk": 4.2,
+    "marketHeat": 83,
+    "liquidity": 87,
+    "riskFlags": ["premium pricing", "condo fee pressure"],
+    "narrative": "Strong tech demand and liquidity, but pricing leaves less room for mistakes."
+  },
+  {
+    "city": "Austin",
+    "area": "East Austin",
+    "propertyType": "Single Family",
+    "avgPricePerSqft": 385,
+    "avgRent": 3325,
+    "growthOutlook": 9.1,
+    "vacancyRisk": 3.5,
+    "marketHeat": 88,
+    "liquidity": 84,
+    "riskFlags": ["renovation competition"],
+    "narrative": "Growth corridor with pricing upside if bought below frenzy levels."
+  },
+  {
+    "city": "Miami",
+    "area": "Brickell",
+    "propertyType": "Condo",
+    "avgPricePerSqft": 690,
+    "avgRent": 3625,
+    "growthOutlook": 6.8,
+    "vacancyRisk": 5.4,
+    "marketHeat": 79,
+    "liquidity": 86,
+    "riskFlags": ["insurance escalation", "storm exposure"],
+    "narrative": "Global demand keeps values resilient, but downside risk is more violent."
+  },
+  {
+    "city": "Phoenix",
+    "area": "Tempe",
+    "propertyType": "Townhouse",
+    "avgPricePerSqft": 295,
+    "avgRent": 2480,
+    "growthOutlook": 7.5,
+    "vacancyRisk": 4.8,
+    "marketHeat": 74,
+    "liquidity": 76,
+    "riskFlags": ["new supply pipeline"],
+    "narrative": "Solid rental demand with moderate growth, but oversupply can soften near-term returns."
+  },
+  {
+    "city": "Nashville",
+    "area": "The Gulch",
+    "propertyType": "Condo",
+    "avgPricePerSqft": 510,
+    "avgRent": 2825,
+    "growthOutlook": 7.2,
+    "vacancyRisk": 4.1,
+    "marketHeat": 77,
+    "liquidity": 81,
+    "riskFlags": ["short-term rental regulation"],
+    "narrative": "Livable urban demand supports occupancy, though regulatory surprises matter."
+  },
+  {
+    "city": "Charlotte",
+    "area": "South End",
+    "propertyType": "Single Family",
+    "avgPricePerSqft": 315,
+    "avgRent": 2710,
+    "growthOutlook": 7.9,
+    "vacancyRisk": 3.6,
+    "marketHeat": 82,
+    "liquidity": 80,
+    "riskFlags": ["rate sensitivity"],
+    "narrative": "Healthy fundamentals and employment mix make this a durable landlord market."
+  }
+]

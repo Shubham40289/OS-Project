@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PulsePass | Admin Panel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body data-page="admin">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="page-transition" id="pageTransition"></div>
+
+    <header class="site-header">
+      <div class="container nav-shell glass-panel">
+        <a class="brand" href="/index.html">
+          <span class="brand-mark"></span>
+          <div><strong>PulsePass</strong><small>Live event booking</small></div>
+        </a>
+        <button class="mobile-nav-toggle" type="button" aria-label="Toggle navigation"><span></span><span></span></button>
+        <nav class="main-nav">
+          <a href="/index.html">Home</a>
+          <a href="/events.html">Events</a>
+          <a href="/admin.html" class="active">Admin</a>
+          <a href="/checkout.html">Checkout</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="theme-toggle" type="button" id="themeToggle">Light mode</button>
+          <a class="wishlist-pill" href="/events.html#wishlist">Wishlist <span id="wishlistCount">0</span></a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container page-shell">
+      <section class="admin-layout">
+        <div class="admin-form-panel glass-panel">
+          <div class="section-headline compact">
+            <div>
+              <span class="eyebrow">Admin panel</span>
+              <h1>Create new events</h1>
+            </div>
+          </div>
+
+          <form class="admin-form" id="adminForm">
+            <label>
+              <span>Event title</span>
+              <input type="text" name="title" required placeholder="Midnight Laugh Riot" />
+            </label>
+            <label>
+              <span>Image URL / path</span>
+              <input type="text" name="image" required placeholder="/images/event-comedy.svg" />
+            </label>
+            <div class="double-field">
+              <label>
+                <span>Date</span>
+                <input type="date" name="date" required />
+              </label>
+              <label>
+                <span>Time</span>
+                <input type="time" name="time" required />
+              </label>
+            </div>
+            <div class="double-field">
+              <label>
+                <span>Price</span>
+                <input type="number" min="200" name="price" required placeholder="1499" />
+              </label>
+              <label>
+                <span>Category</span>
+                <select name="category" required id="adminCategory">
+                  <option value="">Choose category</option>
+                </select>
+              </label>
+            </div>
+            <label>
+              <span>Venue</span>
+              <input type="text" name="venue" required placeholder="Phoenix Arena, Mumbai" />
+            </label>
+            <label>
+              <span>Location</span>
+              <input type="text" name="location" required placeholder="Mumbai" />
+            </label>
+            <label>
+              <span>Description</span>
+              <textarea name="description" rows="4" required placeholder="Describe the atmosphere, lineup, and why people should book."></textarea>
+            </label>
+            <button class="primary-button" type="submit">Publish event</button>
+          </form>
+          <p class="helper-copy">Created events are saved in localStorage and appear instantly across listings.</p>
+        </div>
+
+        <div class="admin-list-panel glass-panel">
+          <div class="section-headline compact">
+            <div>
+              <span class="eyebrow">Live catalog</span>
+              <h2>Manage created events</h2>
+            </div>
+          </div>
+          <div class="admin-events-list" id="adminEventsList"></div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/js/app.js"></script>
+  </body>
+</html>

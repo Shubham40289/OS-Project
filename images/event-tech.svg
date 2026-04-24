@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <rect width="800" height="560" rx="48" fill="#070B12"/>
+  <rect x="28" y="28" width="744" height="504" rx="34" fill="#0E1424"/>
+  <path d="M92 136H708" stroke="#68D3FF" stroke-opacity=".22" stroke-width="2"/>
+  <path d="M92 232H708" stroke="#68D3FF" stroke-opacity=".18" stroke-width="2"/>
+  <path d="M92 328H708" stroke="#68D3FF" stroke-opacity=".14" stroke-width="2"/>
+  <path d="M92 424H708" stroke="#68D3FF" stroke-opacity=".1" stroke-width="2"/>
+  <path d="M170 132V428" stroke="#6BFFB8" stroke-opacity=".18" stroke-width="2"/>
+  <path d="M324 132V428" stroke="#6BFFB8" stroke-opacity=".14" stroke-width="2"/>
+  <path d="M478 132V428" stroke="#6BFFB8" stroke-opacity=".1" stroke-width="2"/>
+  <rect x="108" y="112" width="270" height="336" rx="30" fill="#0B1121" stroke="white" stroke-opacity=".08"/>
+  <text x="138" y="208" fill="#F5F7FF" font-family="Arial, sans-serif" font-size="54" font-weight="700">FUTURE</text>
+  <text x="138" y="272" fill="#6BFFB8" font-family="Arial, sans-serif" font-size="54" font-weight="700">STACK</text>
+  <text x="138" y="338" fill="#B4BBD1" font-family="Arial, sans-serif" font-size="26" letter-spacing="4">BUILDER SUMMIT</text>
+  <circle cx="594" cy="190" r="88" stroke="#68D3FF" stroke-width="18" stroke-opacity=".38"/>
+  <circle cx="594" cy="190" r="46" fill="#68D3FF" fill-opacity=".24"/>
+</svg>

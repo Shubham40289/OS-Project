@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <rect width="800" height="560" rx="48" fill="#0A0812"/>
+  <rect x="30" y="30" width="740" height="500" rx="32" fill="#120F20"/>
+  <circle cx="618" cy="170" r="114" fill="#FF6F91" fill-opacity=".18"/>
+  <path d="M526 194C526 153.131 559.131 120 600 120C640.869 120 674 153.131 674 194V252C674 292.869 640.869 326 600 326C559.131 326 526 292.869 526 252V194Z" fill="#1A142A" stroke="#FF6F91" stroke-opacity=".48" stroke-width="10"/>
+  <path d="M566 330V390" stroke="#FF6F91" stroke-width="10" stroke-linecap="round"/>
+  <path d="M634 330V390" stroke="#FF6F91" stroke-width="10" stroke-linecap="round"/>
+  <path d="M548 390H652" stroke="#FF6F91" stroke-width="10" stroke-linecap="round"/>
+  <rect x="94" y="116" width="262" height="328" rx="28" fill="#140F22" stroke="white" stroke-opacity=".08"/>
+  <text x="126" y="210" fill="#F5F7FF" font-family="Arial, sans-serif" font-size="52" font-weight="700">MIDNIGHT</text>
+  <text x="126" y="274" fill="#FF6F91" font-family="Arial, sans-serif" font-size="52" font-weight="700">LAUGH</text>
+  <text x="126" y="338" fill="#B4BBD1" font-family="Arial, sans-serif" font-size="24" letter-spacing="4">RIOT SPECIAL</text>
+</svg>

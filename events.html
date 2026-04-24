@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PulsePass | Events Listing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body data-page="events">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="page-transition" id="pageTransition"></div>
+
+    <header class="site-header">
+      <div class="container nav-shell glass-panel">
+        <a class="brand" href="/index.html">
+          <span class="brand-mark"></span>
+          <div><strong>PulsePass</strong><small>Live event booking</small></div>
+        </a>
+        <button class="mobile-nav-toggle" type="button" aria-label="Toggle navigation"><span></span><span></span></button>
+        <nav class="main-nav">
+          <a href="/index.html">Home</a>
+          <a href="/events.html" class="active">Events</a>
+          <a href="/admin.html">Admin</a>
+          <a href="/checkout.html">Checkout</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="theme-toggle" type="button" id="themeToggle">Light mode</button>
+          <a class="wishlist-pill" href="#wishlist">Wishlist <span id="wishlistCount">0</span></a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container page-shell">
+      <section class="listing-hero glass-panel">
+        <div>
+          <span class="eyebrow">Event marketplace</span>
+          <h1>Find the right vibe, venue, and price in one responsive listing hub.</h1>
+        </div>
+        <div class="listing-hero-meta">
+          <article class="metric-card glass-subtle">
+            <span>Total results</span>
+            <strong id="resultsCount">0</strong>
+          </article>
+          <article class="metric-card glass-subtle">
+            <span>Fast filling</span>
+            <strong id="fastFillingCount">0</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="filters-layout">
+        <aside class="filters-panel glass-panel">
+          <div class="section-headline compact">
+            <div>
+              <span class="eyebrow">Filters</span>
+              <h2>Refine listings</h2>
+            </div>
+          </div>
+          <label>
+            <span>Search</span>
+            <input type="text" id="searchInput" placeholder="Search by event or city" />
+          </label>
+          <label>
+            <span>Category</span>
+            <select id="categoryFilter">
+              <option value="">All categories</option>
+            </select>
+          </label>
+          <label>
+            <span>Date</span>
+            <input type="date" id="dateFilter" />
+          </label>
+          <label>
+            <span>Budget</span>
+            <select id="priceFilter">
+              <option value="">Any price</option>
+              <option value="0-999">Below Rs. 999</option>
+              <option value="1000-1999">Rs. 1,000 - 1,999</option>
+              <option value="2000-99999">Rs. 2,000+</option>
+            </select>
+          </label>
+          <label>
+            <span>Sort by</span>
+            <select id="sortFilter">
+              <option value="popular">Most popular</option>
+              <option value="latest">Latest</option>
+              <option value="price-low">Price: low to high</option>
+              <option value="price-high">Price: high to low</option>
+            </select>
+          </label>
+          <button class="secondary-button" type="button" id="resetFilters">Reset filters</button>
+        </aside>
+
+        <section class="listing-results">
+          <div class="results-toolbar glass-subtle">
+            <span id="resultsLabel">Showing all events</span>
+            <a class="text-link" href="/admin.html">Create an event</a>
+          </div>
+          <div class="events-grid" id="eventsGrid"></div>
+        </section>
+      </section>
+    </main>
+
+    <script type="module" src="/js/app.js"></script>
+  </body>
+</html>

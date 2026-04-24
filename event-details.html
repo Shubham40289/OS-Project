@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PulsePass | Event Details</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body data-page="details">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="page-transition" id="pageTransition"></div>
+
+    <header class="site-header">
+      <div class="container nav-shell glass-panel">
+        <a class="brand" href="/index.html">
+          <span class="brand-mark"></span>
+          <div><strong>PulsePass</strong><small>Live event booking</small></div>
+        </a>
+        <button class="mobile-nav-toggle" type="button" aria-label="Toggle navigation"><span></span><span></span></button>
+        <nav class="main-nav">
+          <a href="/index.html">Home</a>
+          <a href="/events.html" class="active">Events</a>
+          <a href="/admin.html">Admin</a>
+          <a href="/checkout.html">Checkout</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="theme-toggle" type="button" id="themeToggle">Light mode</button>
+          <a class="wishlist-pill" href="/events.html#wishlist">Wishlist <span id="wishlistCount">0</span></a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container page-shell">
+      <section id="eventDetailsPage"></section>
+    </main>
+
+    <script type="module" src="/js/app.js"></script>
+  </body>
+</html>
